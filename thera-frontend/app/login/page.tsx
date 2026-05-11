@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 export default function LoginPage() {
   return (
     <div className="min-h-screen bg-[#F2ECE2] font-[family-name:var(--font-inter)] overflow-x-hidden selection:bg-[#D6E4F0]">
@@ -21,8 +23,15 @@ export default function LoginPage() {
 
             {/* Logo */}
             <div className="flex justify-center mb-6">
-              <div className="relative w-16 h-16 bg-white/80 backdrop-blur-md rounded-[2rem] flex items-center justify-center shadow-sm border border-white/50">
-                <span className="font-[family-name:var(--font-playfair)] text-[#8AA9BC] text-2xl">T</span>
+              <div className="bg-white/70 backdrop-blur-md rounded-[2rem] px-6 py-3 shadow-sm border border-white/50">
+                <Image
+                  src="/assets/logo-thera.svg"
+                  alt="Thera"
+                  width={200}
+                  height={67}
+                  priority
+                  className="w-40 sm:w-48 h-auto"
+                />
               </div>
             </div>
 

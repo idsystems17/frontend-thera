@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 import {
   LayoutDashboard,
   CalendarDays,
@@ -34,15 +35,15 @@ export default function Sidebar() {
   const NavContent = () => (
     <nav className="flex flex-col h-full">
       {/* Logo */}
-      <div className="px-6 py-6 border-b border-[#EAE4D8]">
-        <div className="flex items-center gap-3">
-          <div className="w-9 h-9 bg-[#D6E4F0] rounded-xl flex items-center justify-center">
-            <span className="font-[family-name:var(--font-playfair)] text-[#5A6376] text-lg">T</span>
-          </div>
-          <span className="font-[family-name:var(--font-playfair)] text-[#5A6376] text-lg tracking-wide">
-            Thera
-          </span>
-        </div>
+      <div className="px-5 py-5 border-b border-[#EAE4D8]">
+        <Image
+          src="/assets/logo-thera.svg"
+          alt="Thera"
+          width={130}
+          height={43}
+          priority
+          className="w-28 xl:w-32 h-auto"
+        />
       </div>
 
       {/* Nav links */}
