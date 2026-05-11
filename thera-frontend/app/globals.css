@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #F2ECE2;
+  --bg-card: #FFFFFF;
+  --text-primary: #5A6376;
+  --text-secondary: #7E8794;
+  --text-muted: #9BA4B0;
+  --accent-blue: #8AA9BC;
+  --accent-blue-light: #D6E4F0;
+  --accent-green: #DBEADF;
+  --accent-green-hover: #CFDFD3;
+  --accent-lavender: #E6E0F2;
+  --border-light: #EAE4D8;
+  --border-blue: #D6E4F0;
+  --sidebar-bg: #FAFAF7;
+  --sidebar-active: #EDF3F7;
+  --status-green: #6BAE8C;
+  --status-yellow: #D4A017;
+  --status-red: #C9706A;
+  --status-gray: #9BA4B0;
+}
+
+@theme inline {
+  --color-bg-main: var(--bg-main);
+  --color-bg-card: var(--bg-card);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-accent-blue: var(--accent-blue);
+  --color-accent-blue-light: var(--accent-blue-light);
+  --color-accent-green: var(--accent-green);
+  --color-accent-green-hover: var(--accent-green-hover);
+  --color-accent-lavender: var(--accent-lavender);
+  --color-border-light: var(--border-light);
+  --color-border-blue: var(--border-blue);
+  --color-sidebar-bg: var(--sidebar-bg);
+  --color-sidebar-active: var(--sidebar-active);
+  --color-status-green: var(--status-green);
+  --color-status-yellow: var(--status-yellow);
+  --color-status-red: var(--status-red);
+  --color-status-gray: var(--status-gray);
+  --font-inter: var(--font-inter);
+  --font-playfair: var(--font-playfair);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-playfair), 'Playfair Display', serif;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D6E4F0; border-radius: 10px; }
+
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); opacity: 0.3; }
+  50% { transform: scale(1.05); opacity: 0.4; }
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide-in-left {
+  from { opacity: 0; transform: translateX(-12px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-pulse-slow { animation: pulse-slow 8s infinite ease-in-out; }
+.animate-fade-in { animation: fade-in 0.4s ease forwards; }
+.animate-slide-in-left { animation: slide-in-left 0.3s ease forwards; }

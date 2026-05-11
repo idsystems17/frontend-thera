@@ -1,0 +1,77 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5B7"/>
+      <stop offset="25%" stop-color="#F4D35E"/>
+      <stop offset="50%" stop-color="#D4A017"/>
+      <stop offset="75%" stop-color="#FFF0A5"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+
+    <filter id="goldGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#FFD700" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="black"/>
+
+  <!-- Monograma -->
+  <g filter="url(#goldGlow)" fill="url(#goldGradient)" stroke="url(#goldGradient)" stroke-width="8">
+
+    <!-- D -->
+    <path d="M370 260
+             L620 260
+             C810 260 910 360 910 600
+             C910 840 810 940 620 940
+             L370 940
+             L370 860
+             L560 860
+             C710 860 800 790 800 600
+             C800 410 710 340 560 340
+             L370 340 Z"/>
+
+    <!-- I -->
+    <rect x="430" y="360" width="70" height="420" rx="10"/>
+
+    <!-- Z -->
+    <path d="M520 390
+             L760 390
+             L580 780
+             L770 780
+             L770 850
+             L500 850
+             L690 460
+             L520 460 Z"/>
+
+    <!-- S curva -->
+    <path d="M640 360
+             C760 360 800 430 760 500
+             C730 550 670 560 620 590
+             C560 630 560 720 650 760
+             C730 790 790 860 700 930
+             C620 990 510 950 470 900"
+          fill="none"
+          stroke-width="24"
+          stroke-linecap="round"/>
+  </g>
+
+  <!-- Texto SYSTEMS -->
+  <text x="600" y="1010"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="88"
+        letter-spacing="20"
+        fill="url(#goldGradient)">
+    SYSTEMS
+  </text>
+
+  <!-- Linha decorativa -->
+  <line x1="340" y1="1080" x2="540" y2="1080" stroke="url(#goldGradient)" stroke-width="4"/>
+  <line x1="660" y1="1080" x2="860" y2="1080" stroke="url(#goldGradient)" stroke-width="4"/>
+
+  <!-- Estrela -->
+  <g transform="translate(600 1080)">
+    <path d="M0 -28 L6 -6 L28 0 L6 6 L0 28 L-6 6 L-28 0 L-6 -6 Z"
+          fill="url(#goldGradient)"/>
+  </g>
+</svg>
